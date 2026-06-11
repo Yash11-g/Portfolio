@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Yash Gupta — Marketing & Strategy</title>
+<title>Yash Gupta — Marketing & Growth</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <style>
@@ -74,11 +74,11 @@
   .edu-detail { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--mid); letter-spacing: 0.06em; margin-bottom: 6px; }
   .edu-notes { font-size: 13px; color: #888; line-height: 1.65; margin-top: 12px; }
   #contact { background: var(--accent); padding: 80px 64px; }
-  .contact-inner { max-width: 720px; margin: 0 auto; text-align: center; }
+  .contact-inner { max-width: 720px; margin: 0 auto; text-align: left; }
   .contact-eyebrow { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(255,255,255,0.6); margin-bottom: 20px; }
   .contact-headline { font-family: 'DM Serif Display', serif; font-size: clamp(32px, 5vw, 56px); color: var(--white); line-height: 1.1; margin-bottom: 20px; }
   .contact-sub { font-size: 15px; color: rgba(255,255,255,0.75); margin-bottom: 40px; line-height: 1.65; }
-  .contact-links { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+  .contact-links { display: flex; justify-content: flex-start; gap: 20px; flex-wrap: wrap; }
   .contact-link { display: flex; align-items: center; gap: 8px; padding: 12px 24px; background: rgba(255,255,255,0.12); color: var(--white); text-decoration: none; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; border: 1px solid rgba(255,255,255,0.25); transition: background 0.2s; }
   .contact-link:hover { background: rgba(255,255,255,0.22); }
   footer { background: var(--ink); color: var(--mid); text-align: center; padding: 24px; font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.1em; }
@@ -147,8 +147,11 @@
     color: #444;
   }
   .hiw-icon {
-    font-size: 20px;
+    font-size: 18px;
+    font-weight: 300;
     color: var(--accent2);
+    font-family: "DM Mono", monospace;
+    letter-spacing: 0;
   }
   .hiw-title {
     font-family: 'DM Serif Display', serif;
@@ -172,6 +175,14 @@
     .hiw-grid { grid-template-columns: 1fr; }
     .hiw-card--wide { grid-column: span 1; }
   }
+
+  .hiw-svg {
+    width: 22px;
+    height: 22px;
+    color: var(--accent2);
+    stroke: var(--accent2);
+    flex-shrink: 0;
+  }
 </style>
 </head>
 <body>
@@ -190,8 +201,8 @@
   <div class="hero-left">
     <p class="hero-eyebrow">MBA Candidate · Graduating Aug 2026</p>
     <h1 class="hero-name">Yash<br/><em>Gupta</em></h1>
-    <p class="hero-title">Marketing · Strategy · Digital Marketing</p>
-    <p class="hero-bio">MBA Marketing candidate with internship experience across HR process automation, business strategy, and digital marketing. I enjoy working on structured projects, learning new tools quickly, and collaborating with different teams to solve problems. My experience includes digital content management, market research, and supporting AI-enabled internal workflows. Outside academics and work, you'll usually find me in the gym or listening to music.</p>
+    <p class="hero-title">Marketing · Growth · MarTech</p>
+    <p class="hero-bio">MBA candidate in Marketing with experience across AI-powered workflow design, business strategy, and digital content operations. I approach work with a structured mindset — breaking goals into trackable milestones and reviewing progress consistently. I adapt quickly to new environments, pick up tools and concepts fast, and value building genuine professional relationships.</p>
     <div class="hero-cta">
       <a href="#contact" class="btn-primary">Get in Touch</a>
       <a href="#experience" class="btn-ghost">See My Work</a>
@@ -206,7 +217,7 @@
       <div class="stat-row"><span class="stat-label">Target Role</span><span class="stat-val accent">Product Marketing · Growth</span></div>
       <div class="stat-row"><span class="stat-label">Band</span><span class="stat-val">8–12 LPA</span></div>
       <div class="stat-row"><span class="stat-label">Email</span><span class="stat-val" style="font-size:12px;">yashgupta199.yg@gmail.com</span></div>
-      <div class="stat-row"><span class="stat-label">LinkedIn</span><span class="stat-val" style="font-size:12px;">in.linkedin.com/in/yash-gupta-069ab7206</span></div>
+      <div class="stat-row"><span class="stat-label">LinkedIn</span><span class="stat-val" style="font-size:12px;">linkedin.com/in/yash-gupta-069ab7206</span></div>
     </div>
   </div>
 </section>
@@ -222,48 +233,48 @@
     <div class="hiw-card">
       <div class="hiw-top">
         <span class="hiw-num">01</span>
-        <span class="hiw-icon">◎</span>
+        <span class="hiw-icon"><svg class="hiw-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><line x1="12" y1="3" x2="12" y2="1"/></svg></span>
       </div>
       <h3 class="hiw-title">Goal-Oriented</h3>
-      <p class="hiw-body">I don't just set goals — I break them down. Long-term ambitions get split into short-term milestones, each with a clear KPI. I track progress, note what's working, and adjust fast. It's how I stay directional in fast-moving environments.</p>
+      <p class="hiw-body">I work best when I have a clear direction. I break long-term goals into short-term milestones, assign KPIs to each, and note my progress along the way. This keeps me accountable and helps me course-correct early.</p>
     </div>
 
     <div class="hiw-card">
       <div class="hiw-top">
         <span class="hiw-num">02</span>
-        <span class="hiw-icon">⚡</span>
+        <span class="hiw-icon"><svg class="hiw-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
       </div>
       <h3 class="hiw-title">Fast Learner</h3>
-      <p class="hiw-body">New tool? New domain? New team? I pick things up quickly and start contributing before most people finish the onboarding deck. My range — from AI workflow design to GTM strategy to content ops — is proof of that.</p>
+      <p class="hiw-body">I pick up new tools, concepts, and environments relatively quickly. Across my internships, I have worked in HR tech, investment strategy, and digital marketing — each requiring a different skill set that I built on the go.</p>
     </div>
 
     <div class="hiw-card">
       <div class="hiw-top">
         <span class="hiw-num">03</span>
-        <span class="hiw-icon">↔</span>
+        <span class="hiw-icon"><svg class="hiw-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></span>
       </div>
       <h3 class="hiw-title">Highly Adaptable</h3>
-      <p class="hiw-body">I've worked in HR tech, investment strategy, and digital marketing — each time adjusting my lens without losing my edge. Change doesn't slow me down; it sharpens my thinking.</p>
+      <p class="hiw-body">I have worked across different industries and team structures, and I find it straightforward to adjust my approach depending on the context. I do not need everything to be defined before I can get started.</p>
     </div>
 
     <div class="hiw-card">
       <div class="hiw-top">
         <span class="hiw-num">04</span>
-        <span class="hiw-icon">◈</span>
+        <span class="hiw-icon"><svg class="hiw-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
       </div>
       <h3 class="hiw-title">Natural Connector</h3>
-      <p class="hiw-body">I genuinely enjoy meeting people — colleagues, collaborators, or someone I just met at a networking event. I believe the best ideas come from the best conversations, and I work hard to create both.</p>
+      <p class="hiw-body">I am comfortable initiating conversations and building professional relationships. Whether within a team or at a networking event, I find it easy to connect with people and I value those connections long-term.</p>
     </div>
 
     <div class="hiw-card hiw-card--wide">
       <div class="hiw-left">
         <div class="hiw-top">
           <span class="hiw-num">05</span>
-          <span class="hiw-icon">♪</span>
+          <span class="hiw-icon"><svg class="hiw-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
         </div>
         <h3 class="hiw-title">Music & The Gym</h3>
       </div>
-      <p class="hiw-body">Music is how I think. The gym is how I stay disciplined. Both are about showing up consistently — even when it's hard — and finding rhythm in the grind. That mindset carries into everything I do professionally.</p>
+      <p class="hiw-body">Outside of work, I listen to a lot of music and train regularly at the gym. Both have taught me the value of consistency and showing up even when motivation is low — something I carry into my professional habits as well.</p>
     </div>
 
   </div>
@@ -285,8 +296,8 @@
         <h3 class="exp-role">HR Process Automation Intern</h3>
         <p class="exp-company">Landmark Group · Remote</p>
         <ul class="exp-bullets">
-          <li>Led UI/UX design for an AI-powered interview transcript upload and summary generation workflow, cutting post-interview documentation time by ~40%.</li>
-          <li>Built a dynamic HR report generation tool supporting a 4-member cross-functional team within a 2-month sprint cycle.</li>
+          <li>Contributed to UI/UX design for an AI-powered interview transcript upload and summary generation workflow, reducing post-interview documentation time by an estimated 40%.</li>
+          <li>Supported the development of a dynamic HR report generation tool for a 4-member cross-functional team, delivered within a 2-month sprint cycle.</li>
           <li>Facilitated collaboration across HR, technology, and design verticals ensuring on-time delivery of all automation milestones.</li>
         </ul>
         <div class="exp-tag-list">
@@ -304,7 +315,7 @@
         <p class="exp-company">Agile Capital Services</p>
         <ul class="exp-bullets">
           <li>Conducted market research and competitive analysis to support go-to-market decisions across 3+ active investment cycles.</li>
-          <li>Synthesised industry findings into strategy briefs for senior stakeholders using SWOT/PESTEL frameworks in live sprint discussions.</li>
+          <li>Consolidated research findings into strategy briefs for senior stakeholders, applying SWOT and PESTEL frameworks in sprint discussions.</li>
         </ul>
         <div class="exp-tag-list">
           <span class="exp-tag">Go-to-Market</span><span class="exp-tag">Market Research</span><span class="exp-tag">Business Analysis</span>
@@ -346,7 +357,7 @@
     <div class="skill-block">
       <p class="skill-cat">Tools & Platforms</p>
       <ul class="skill-list">
-        <li>Canva</li><li>Cursor / VS Code</li><li>GitHub</li><li>SAP ERP (MM/SD)</li><li>Instagram Reels Editor</li>
+        <li>Canva</li><li>Cursor / VS Code</li><li>GitHub</li><li>SAP ERP — MM/SD (Academic)</li><li>Instagram Reels Editor</li>
       </ul>
     </div>
     <div class="skill-block">
@@ -374,7 +385,7 @@
       <h3 class="edu-deg">MBA — Specialisation in Marketing</h3>
       <p class="edu-school">O.P. Jindal Global University</p>
       <p class="edu-detail">CGPA 6.78 / 8.0 · Expected Aug 2026</p>
-      <p class="edu-notes">Distinguished member, University Business Society. Coursework: SAP ERP (MM/SD), Marketplace Simulation, Retail Management, Omnichannel Strategy.</p>
+      <p class="edu-notes">Distinguished member, University Business Society. Coursework: SAP ERP MM/SD, Marketplace Simulation, Retail Management, Omnichannel Strategy.</p>
     </div>
     <div class="edu-card">
       <h3 class="edu-deg">BBA — Entrepreneurship</h3>
@@ -389,13 +400,13 @@
   <div class="contact-inner">
     <p class="contact-eyebrow">Open to Opportunities</p>
     <h2 class="contact-headline">Let's build something together.</h2>
-    <p class="contact-sub">I'm actively looking for roles in Product Marketing, Growth, and Digital Marketing. If you're building something interesting and need someone who ships fast and thinks strategically — reach out.</p>
+    <p class="contact-sub">I'm actively looking for roles in Product Marketing, Growth, and MarTech. If you're building something interesting and need someone who ships fast and thinks strategically — reach out.</p>
     <div class="contact-links">
       <a href="mailto:yashgupta199.yg@gmail.com" class="contact-link">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
         Email Me
       </a>
-      <a href="https://in.in.linkedin.com/in/yash-gupta-069ab7206-069ab7206" target="_blank" class="contact-link">
+      <a href="https://in.linkedin.com/in/yash-gupta-069ab7206" target="_blank" class="contact-link">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
         LinkedIn
       </a>
